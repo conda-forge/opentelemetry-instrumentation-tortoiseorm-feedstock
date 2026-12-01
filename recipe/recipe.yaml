@@ -2,17 +2,15 @@
 schema_version: 1
 
 context:
-  version: "0.64b0"
+  version: "0.66b3"
 
 package:
   name: opentelemetry-instrumentation-tortoiseorm
   version: ${{ version }}
 
 source:
-  url: 
-    https://pypi.org/packages/source/o/opentelemetry-instrumentation-tortoiseorm/opentelemetry_instrumentation_tortoiseorm-${{
-    version }}.tar.gz
-  sha256: 9108539712c554a567171ace27572b4a6304bc76d4d70eee1f50e94bb500989c
+  url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-tortoiseorm/opentelemetry_instrumentation_tortoiseorm-${{ version }}.tar.gz
+  sha256: 94571cc900e488176bf94ea7dcc73eb9651b4198687027bc074c72148398c0ae
 
 build:
   number: 0
@@ -43,8 +41,7 @@ tests:
         - "*"
 
 about:
-  homepage: 
-    https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-tortoiseorm
+  homepage: https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-tortoiseorm
   license: Apache-2.0
   license_file: LICENSE
   summary: OpenTelemetry Instrumentation for Tortoise ORM
